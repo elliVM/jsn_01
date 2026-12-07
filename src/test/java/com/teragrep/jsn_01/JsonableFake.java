@@ -51,7 +51,7 @@ import jakarta.json.JsonObject;
 public final class JsonableFake implements Jsonable {
 
     @Override
-    public JsonObject asJasonObject() {
+    public JsonObject asJsonObject() {
         return Json.createObjectBuilder().add("header", "header").add("body", "body").build();
     }
 }

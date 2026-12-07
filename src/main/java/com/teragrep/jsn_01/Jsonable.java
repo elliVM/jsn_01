@@ -49,6 +49,6 @@ import jakarta.json.JsonObject;
 
 public interface Jsonable {
 
-    public abstract JsonObject asJasonObject();
+    public abstract JsonObject asJsonObject();
 
 }

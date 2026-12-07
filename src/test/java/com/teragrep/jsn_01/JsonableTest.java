@@ -53,6 +53,6 @@ public final class JsonableTest {
     @Test
     public void testJsonableInterfaceExpectedMethodsExist() {
         final Jsonable jsonable = new JsonableFake();
-        Assertions.assertDoesNotThrow(jsonable::asJasonObject);
+        Assertions.assertDoesNotThrow(jsonable::asJsonObject);
     }
 }
