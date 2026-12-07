@@ -47,8 +47,16 @@ package com.teragrep.jsn_01;
 
 import jakarta.json.JsonObject;
 
+/**
+ * Represents an object capable of providing its JSON representation.
+ */
 public interface Jsonable {
 
+    /**
+     * Returns the {@code JsonObject} representation of this object.
+     *
+     * @return {@link JsonObject} JSON representation
+     */
     public abstract JsonObject asJsonObject();
 
 }
