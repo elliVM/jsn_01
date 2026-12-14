@@ -21,8 +21,11 @@ import jakarta.json.JsonObject;
 
 public final class JsonableFake implements Jsonable {
 
+    private static final String header = "header";
+    private static final String body = "body";
+
     @Override
     public JsonObject asJsonObject() {
-        return Json.createObjectBuilder().add("header", "header").add("body", "body").build();
+        return Json.createObjectBuilder().add("header", header).add("body", body).build();
     }
 }
